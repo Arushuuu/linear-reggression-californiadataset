@@ -14,11 +14,3 @@ California Housing Dataset
 ## Results
 Scratch model produced results nearly identical to sklearn implementation.
 
-## How to Run
-Install dependencies:
-
-pip install numpy pandas matplotlib scikit-learn
-
-Then run:
-
-python lineregg.py
